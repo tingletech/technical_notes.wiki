@@ -1,5 +1,9 @@
  * wireframes
 
+ * requirements
+
+## Some Key Requirements
+
  * Combine maintenance UI and front-end record display UI into one UI environment. Public view allows all users to see published records.
 
  * Establish a way to provide tracking for different versions of an entire record and components within a record.
